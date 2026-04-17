@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "Sony WH-1000XM5 Noise Cancelling Headphones",
+    "price": 348.00,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.8,
+    "reason": "Top rated in Audio"
+  },
+  {
+    "id": "2",
+    "name": "Apple Watch Series 9",
+    "price": 399.00,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.9,
+    "reason": "Trending Smartwatch"
+  },
+  {
+    "id": "3",
+    "name": "Minimalist Leather Backpack",
+    "price": 120.00,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.5,
+    "reason": "Popular choice for daily commute"
+  },
+  {
+    "id": "4",
+    "name": "Ergonomic Office Chair",
+    "price": 250.00,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.7,
+    "reason": "Highly rated for WFH setups"
+  },
+  {
+    "id": "5",
+    "name": "Mechanical Gaming Keyboard",
+    "price": 150.00,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.6,
+    "reason": "Best-seller in Gaming Accessories"
+  },
+  {
+    "id": "6",
+    "name": "Ceramic Coffee Mug Set",
+    "price": 35.00,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.8,
+    "reason": "Staff pick for cozy mornings"
+  },
+  {
+    "id": "7",
+    "name": "Classic Aviator Sunglasses",
+    "price": 180.00,
+    "category": "Fashion",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.4,
+    "reason": "Summer essential"
+  },
+  {
+    "id": "8",
+    "name": "Smart Home Hub Display",
+    "price": 129.00,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1558089687-f282ffcbc126?auto=format&fit=crop&q=80&w=400",
+    "rating": 4.6,
+    "reason": "Great for home automation"
+  }
+]
